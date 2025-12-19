@@ -1,0 +1,13 @@
+package com.example.leavemanage;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class LeavemanageApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(LeavemanageApplication.class, args);
+	}
+
+}
